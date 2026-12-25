@@ -13,13 +13,13 @@
 
 ## 龍 About
 
-I'm a master's student at **Istinye University** in Istanbul. I work on 3D deep learning for congenital heart disease: finding the chambers and vessels in children's heart scans. I'm also interested in audio-visual AI, especially generating sound from video and spatial audio.
+I'm doing my master's in **AI Engineering** at **Istinye University** in Istanbul, where I also graduated in **Computer Engineering**. I work at the university's **XR Lab** on 3D deep learning for congenital heart disease: finding the chambers and vessels in children's heart scans. I'm also interested in audio-visual AI, especially generating sound from video and spatial audio.
 
 Outside the lab I build whatever I wish existed, like a live satellite tracker.
 
 ## 研究 Research
 
-I'm a student researcher on a **TÜBİTAK-funded** project on 3D segmentation of congenital heart CT.
+At the XR Lab, I'm a researcher on a **TÜBİTAK-funded** project on 3D segmentation of congenital heart CT.
 
 | Year | Paper (co-author) | Venue |
 |:---:|---|---|
