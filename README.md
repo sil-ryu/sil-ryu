@@ -1,144 +1,100 @@
 <div align="center">
 
-```
-龍  S I L R A G O N  R Y U  龍
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:0B1220,55:1D3B66,100:3E8EE6&amp;text=Ahmed%20Boray&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=36&amp;desc=%E3%82%B7%E3%83%AB%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%A5%E3%83%BC&amp;descSize=20&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="Ahmed Boray, シルラゴン・リュー">
 
-# Ahmed Boray · シルラゴン・リュー
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;pause=1200&amp;color=4F9BEA&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=40&amp;lines=Teaching%20machines%20to%20read%20hearts;3D%20segmentation%20of%20congenital%20heart%20disease;Curious%20about%20sound%2C%20video%20and%20space" alt="Teaching machines to read hearts">
 
-**`AI/ML Engineer · Full-Stack Dev · Researcher`**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1000&color=A8B5C8&center=true&vCenter=true&width=600&lines=Building+systems+that+think+and+act.;Computer+Engineering+%40+Istinye+University;Published+Researcher+%7C+EHJ+Digital+Health+%272026;Intern+%40+AITC+%7C+Django+%C2%B7+Tailwind+%C2%B7+DevOps;Silragon+Ryu+%E2%80%94+silver+%2B+%E7%AB%9C)](https://git.io/typing-svg)
+<a href="https://linkedin.com/in/ahmed-boray"><img src="https://img.shields.io/badge/LinkedIn-16233A?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzdDQjhGRiI%2BPGNpcmNsZSBjeD0iNCIgY3k9IjQiIHI9IjIuNCIvPjxwYXRoIGQ9Ik0yIDguNWg0VjIySDJ6TTkgOC41aDMuOHYxLjljLjctMS4yIDIuMS0yLjIgNC4xLTIuMiA0IDAgNS4xIDIuNTAwIDUuMTAwIDZWMjJoLTR2LTdjMC0xLjgwMC0uNC0zLjIwMC0yLjIwMC0zLjIwMFMxMyAxMy4yMDAgMTMgMTV2N0g5eiIvPjwvc3ZnPg%3D%3D&amp;logoColor=7CB8FF" alt="LinkedIn"></a>
+<a href="https://scholar.google.com/citations?user=4p4ct_AAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-16233A?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=7CB8FF" alt="Google Scholar"></a>
+<a href="mailto:ahmedegy263@gmail.com"><img src="https://img.shields.io/badge/Email-16233A?style=for-the-badge&amp;logo=gmail&amp;logoColor=7CB8FF" alt="Email"></a>
+<a href="https://instagram.com/sil_ryu"><img src="https://img.shields.io/badge/Instagram-16233A?style=for-the-badge&amp;logo=instagram&amp;logoColor=7CB8FF" alt="Instagram"></a>
 
 </div>
-
----
-
-```
-// mission  → build systems that bite back
-// status   → graduating Jun 2026 · shipping daily
-```
-
----
 
 ## 龍 About
 
-I'm an AI/ML engineer and full-stack developer finishing my Computer Engineering degree at **Istinye University** (Istanbul). My work lives at the intersection of deep learning, embedded systems, and production software — from edge-deployed security AI running on a Raspberry Pi to published medical imaging research.
+I'm a master's student at **Istinye University** in Istanbul. I work on 3D deep learning for congenital heart disease: finding the chambers and vessels in children's heart scans. I'm also interested in audio-visual AI, especially generating sound from video and spatial audio.
 
-- 🔬 **Student Researcher** — TÜBİTAK-funded deep learning for pediatric cardiovascular MRI segmentation
-- 📄 **2× Undergraduate Publications** — *European Heart Journal Digital Health* (2026) · *TIPTEKNO* (2025)
-- 🏢 **Intern @ AITC** (Saudi Arabia) — Django · Tailwind · DevOps
+Outside the lab I build whatever I wish existed, like a live satellite tracker.
 
----
+## 研究 Research
 
-## ⚙️ Tech Stack
+I'm a student researcher on a **TÜBİTAK-funded** project on 3D segmentation of congenital heart CT.
 
-<div align="center">
+| Year | Paper (co-author) | Venue |
+|:---:|---|---|
+| 2026 | Federated Learning for Multi-Class 3D Cardiac Segmentation Using Convolutional and Transformer Models | Computing in Cardiology |
+| 2026 | [Deep learning-based automatic segmentation in pediatric cardiovascular imaging](https://doi.org/10.1093/ehjdh/ztaf143.105) | European Heart Journal – Digital Health, Suppl. 1 |
+| 2025 | [3D U-Net-Based Deep Learning Approach for Pediatric Cardiovascular MRI Segmentation](https://doi.org/10.1109/TIPTEKNO68206.2025.11270201) | TIPTEKNO |
 
-**Languages**
+## 作品 Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+<a href="https://github.com/sil-ryu/Rinkai"><img src="https://raw.githubusercontent.com/sil-ryu/Rinkai/HEAD/docs/screenshots/sky-satellites-1366x768.png" width="100%" alt="Rinkai showing a 3D globe with satellites, the orbits of the ISS and Tiangong, and a list of everyone in space"></a>
 
-**ML / AI**
+### [Rinkai 臨界](https://github.com/sil-ryu/Rinkai)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Llama](https://img.shields.io/badge/Llama_3.3-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper_STT-412991?style=flat-square&logo=openai&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS_RAG-00A67E?style=flat-square&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Gymnasium](https://img.shields.io/badge/Gymnasium-RL-8B5CF6?style=flat-square&logoColor=white)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-edge-6B7280?style=flat-square&logoColor=white)
+A space sim in the browser that runs on real data. It tracks the ISS, Tiangong and more than 1,700 satellites on a 3D globe, lists everyone currently in space, and keeps working offline from bundled snapshots.
 
-**Backend / Full-Stack**
+<code>TypeScript</code> <code>React</code> <code>three.js</code> <code>FastAPI</code>
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sil-ryu/Komi"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=150&amp;color=0:0B1220,55:1D3B66,100:3E8EE6&amp;text=%E5%BF%83%E3%81%AE%E9%8F%A1&amp;fontColor=E6EBF2&amp;fontSize=58&amp;fontAlign=50&amp;fontAlignY=52" width="100%" alt="Komi"></a>
+<h3><a href="https://github.com/sil-ryu/Komi">Komi</a></h3>
+<p>Reads an emotional piece of text and gives back a grounded view of the situation and what to do next. Runs entirely on your own machine. My fine-tuned emotion classifier reaches 92.85% accuracy.</p>
+<p><code>Django</code> <code>DistilRoBERTa</code> <code>Llama 3.1</code> <code>Docker</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sil-ryu/RYU-Scape"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=150&amp;color=0:0B1220,55:1D3B66,100:3E8EE6&amp;text=%E9%BE%8D%E6%99%AF&amp;fontColor=E6EBF2&amp;fontSize=58&amp;fontAlign=50&amp;fontAlignY=52" width="100%" alt="RYU-Scape"></a>
+<h3><a href="https://github.com/sil-ryu/RYU-Scape">RYU-Scape</a></h3>
+<p>Finds buildings in a satellite photo, combines them with a height map, and builds a 3D scene you can rotate and explore.</p>
+<p><code>PyTorch</code> <code>DeepLabV3</code> <code>OpenGL</code> <code>PyQt5</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sil-ryu/astronomical-recognition"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=150&amp;color=0:0B1220,55:1D3B66,100:3E8EE6&amp;text=%E5%A4%A9%E4%BD%93&amp;fontColor=E6EBF2&amp;fontSize=58&amp;fontAlign=50&amp;fontAlignY=52" width="100%" alt="Astronomical Recognition"></a>
+<h3><a href="https://github.com/sil-ryu/astronomical-recognition">Astronomical Recognition</a></h3>
+<p>A team study I led on recognising 11 solar-system bodies. It compares an MLP, a custom CNN and a fine-tuned ResNet-18.</p>
+<p><code>PyTorch</code> <code>TensorFlow</code> <code>ResNet-18</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sil-ryu/meeting-summarizer"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=150&amp;color=0:0B1220,55:1D3B66,100:3E8EE6&amp;text=%E8%A6%81%E7%B4%84&amp;fontColor=E6EBF2&amp;fontSize=58&amp;fontAlign=50&amp;fontAlignY=52" width="100%" alt="Meeting Summarizer"></a>
+<h3><a href="https://github.com/sil-ryu/meeting-summarizer">Meeting Summarizer</a></h3>
+<p>Four summarisation models built and trained on conversations, then chained into one pipeline behind a web app.</p>
+<p><code>PyTorch</code> <code>LSTM</code> <code>GRU</code> <code>Django</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sil-ryu/focus_lock"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=150&amp;color=0:0B1220,55:1D3B66,100:3E8EE6&amp;text=%E9%9B%86%E4%B8%AD&amp;fontColor=E6EBF2&amp;fontSize=58&amp;fontAlign=50&amp;fontAlignY=52" width="100%" alt="Focus Lock"></a>
+<h3><a href="https://github.com/sil-ryu/focus_lock">Focus Lock</a></h3>
+<p>A Windows app for deep work. It opens your PDF full screen, blocks the shortcuts that pull you away, and keeps a timer running.</p>
+<p><code>Python</code> <code>PyQt5</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=150&amp;color=0:0B1220,55:1D3B66,100:3E8EE6&amp;text=%E5%AE%88%E8%AD%B7&amp;fontColor=E6EBF2&amp;fontSize=58&amp;fontAlign=50&amp;fontAlignY=52" width="100%" alt="Koryu">
+<h3>Koryu</h3>
+<p>An offline security camera system with on-device detection and voice, running on a Raspberry Pi 5. Not public yet.</p>
+<p><code>YOLOv8</code> <code>Phi-3 Mini</code> <code>Whisper</code> <code>llama.cpp</code></p>
+</td>
+</tr>
+</table>
 
-**DevOps / Infra**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-
-</div>
-
----
-
-## 📂 Notable Projects
-
-| Project | Description | Stack |
-|--------|-------------|-------|
-| **[Koryu](https://github.com/sil-ryu/koryu)** 🐉 | Fully offline edge-AI security system — YOLOv8 weapon detection at 25 FPS, Phi-3 Mini + Whisper STT, FAISS RAG on Raspberry Pi 5 | Python · NCNN · llama.cpp · PySide6 |
-| **[KAGE OS](https://github.com/sil-ryu/kage-os)** 🌑 | Desktop-OS-style portfolio with GitHub & Scholar live integrations. Dark Japanese aesthetic. | Django · React/Vite · Railway |
-| **[Shinryu](https://github.com/sil-ryu/shinryu)** ⚡ | Flow-based execution engine — intent parsing, domain-capped scheduling, single-next-action architecture | Django · PostgreSQL · LLM chain |
-| **[RYU-Scape](https://github.com/sil-ryu/ryu-scape)** 🛰️ | Satellite imagery analysis with evolutionary NAS for flood detection (JP/EG domains) | Python · PyTorch · Gymnasium |
-| **[Komi](https://github.com/sil-ryu/komi)** 🪞 | Emotion & cognitive distortion detection app — fine-tuned DistilRoBERTa, 92.85% accuracy | Django · NLP · TF-IDF |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=sil-ryu&style=for-the-badge&color=fe428e&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/sil-ryu?style=for-the-badge&color=a960e4&label=FOLLOWERS&logo=github&logoColor=white)
-![Stars](https://img.shields.io/github/stars/sil-ryu?style=for-the-badge&color=f8d847&label=TOTAL+STARS&logo=github&logoColor=black)
-![Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=fd7014&label=PUBLIC+REPOS&logo=github&logoColor=white&query=public_repos&url=https://api.github.com/users/sil-ryu)
-[![wakatime](https://wakatime.com/badge/user/7253bd4a-7260-412c-888d-d4d094120e2e.svg)](https://wakatime.com/@7253bd4a-7260-412c-888d-d4d094120e2e)
-
-<br/>
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=sil-ryu&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B)](https://github.com/ryo-ma/github-profile-trophy)
-
-<br/>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sil-ryu&theme=radical&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 📄 Publications
-
-- **Ahmed Boray et al.** — *Deep Learning for Pediatric Cardiovascular MRI Segmentation* · European Heart Journal Digital Health, 2026
-- **Ahmed Boray et al.** — *3D U-Net-Based Deep Learning Approach for Pediatric Cardiovascular MRI Segmentation* · TIPTEKNO, 2025
-
----
-
-## 🌐 Connect
+## 道具 Tools
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-boray)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/sil_ryu)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmedegy263@gmail.com)
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv,ts,react,threejs,tailwind" alt="Python, PyTorch, scikit-learn, OpenCV, TypeScript, React, three.js, Tailwind">
 
-</div>
+<img src="https://skillicons.dev/icons?i=django,fastapi,postgres,docker,githubactions,linux,raspberrypi,flutter" alt="Django, FastAPI, PostgreSQL, Docker, GitHub Actions, Linux, Raspberry Pi, Flutter">
 
----
+<br>
 
-<div align="center">
+**竜は常に前へ**<br>
+<sub>The dragon always moves forward.</sub>
 
-```
-竜は常に前へ — The dragon always moves forward.
-```
-
-*Building in the open.*
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=110&amp;color=0:0B1220,55:1D3B66,100:3E8EE6" width="100%" alt="">
 
 </div>
